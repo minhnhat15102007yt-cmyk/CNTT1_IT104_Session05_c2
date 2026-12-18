@@ -1,0 +1,37 @@
+ body {
+    font-family: Arial , sans-serif;
+    background-color: #fdfaf3 ; 
+    color: #2e2e2e ;
+    font-size: 16px ; 
+    line-height: 1.6 ; 
+
+    
+
+}
+h1 {
+    color: #0e5a6d ;
+    font-size : 28px ; 
+    text-transform: uppercase ; 
+
+
+
+}
+strong {
+    color: #a3271c;
+
+}
+blockquote{
+    color: #0e5a6d;
+    text-transform : italic ;
+    opacity: 0.1 ;
+    
+
+}
+footer { 
+    font-size : 14px ; 
+    color: #5b5b5b;
+    text-align : center ; 
+
+
+    
+}
